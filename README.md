@@ -1,14 +1,14 @@
 <!--
   GitHub Profile README for github.com/dbs-mnnit
-  Built around backend engineering, distributed systems, and production AI.
+  Built around AI agents, evals, and backend engineering.
 -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,45:0f172a,75:0f766e,100:22d3ee&text=Digvijay%20Bahadur%20Singh&fontColor=f8fafc&fontSize=42&fontAlignY=38&desc=Backend%20Software%20Engineer%20%E2%80%A2%20Distributed%20Systems%20%E2%80%A2%20Applied%20AI&descAlignY=59&descSize=17&animation=fadeIn" alt="Digvijay Bahadur Singh" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,45:0f172a,75:0f766e,100:22d3ee&text=Digvijay%20Bahadur%20Singh&fontColor=f8fafc&fontSize=42&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20LLM%20Agents%20%E2%80%A2%20Evals%20%E2%80%A2%20Backend%20Systems&descAlignY=59&descSize=17&animation=fadeIn" alt="Digvijay Bahadur Singh" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&multiline=false&repeat=true&width=900&height=45&lines=I+build+backend+systems+that+stay+correct+under+load.;5M%2B+messages%2Fday+%7C+10M%2B+API+requests%2Fday.;Kafka%2C+Redis%2C+distributed+workers%2C+RAG+and+AI+agents." alt="Engineering focus" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&multiline=false&repeat=true&width=900&height=45&lines=I+build+AI+agents+and+the+evals+that+test+them.;5M%2B+messages%2Fday+%7C+10M%2B+API+requests%2Fday.;Node.js%2C+LangGraph%2C+RAG%2C+Kafka+and+Redis." alt="Engineering focus" />
 </a>
 
 <br />
@@ -28,25 +28,23 @@
 
 ## Engineering systems that do not panic when traffic does
 
-I am a **Backend Software Engineer** who designs scalable, fault-tolerant platforms for customer engagement, campaign automation, payments, analytics, and AI-powered workflows.
+I am the **Founding AI Engineer** at EkamApps, where I lead three engineers on an AI research product. I build LLM agents, the evals that test them, and the backends they run on.
 
 My work sits where systems become difficult: **high throughput, partial failure, duplicate delivery, provider limits, asynchronous execution, database bottlenecks, and unreliable model output**. I turn those constraints into APIs and workflows that are measurable, recoverable, and safe to retry.
 
-```java
-public final class EngineeringProfile {
-    String role = "Backend Software Engineer";
-
-    List<String> core = List.of(
-        "Distributed Systems",
-        "Event-Driven Architecture",
-        "Backend Scalability",
-        "Database Performance",
-        "Production AI Workflows"
-    );
-
-    String principle =
-        "A system is production-ready when failure is expected, observable, and recoverable.";
-}
+```js
+const profile = {
+  role: "Founding AI Engineer",
+  core: [
+    "LLM Agents",
+    "Evals",
+    "Retrieval (RAG)",
+    "Event-Driven Backends",
+    "Database Performance",
+  ],
+  principle:
+    "A system is production-ready when failure is expected, observable, and recoverable.",
+};
 ```
 
 ---
@@ -54,6 +52,24 @@ public final class EngineeringProfile {
 ## Production impact
 
 <table>
+<tr>
+<td align="center" width="25%">
+  <h2>254</h2>
+  <sub>Eval test cases scoring each AI change</sub>
+</td>
+<td align="center" width="25%">
+  <h2>~50%</h2>
+  <sub>Lower AI pipeline spend</sub>
+</td>
+<td align="center" width="25%">
+  <h2>99%</h2>
+  <sub>Valid structured AI outputs</sub>
+</td>
+<td align="center" width="25%">
+  <h2>5,000+</h2>
+  <sub>Merchants on the platform</sub>
+</td>
+</tr>
 <tr>
 <td align="center" width="25%">
   <h2>10M+</h2>
@@ -64,30 +80,12 @@ public final class EngineeringProfile {
   <sub>SMS, WhatsApp and email messages per day</sub>
 </td>
 <td align="center" width="25%">
-  <h2>10K+</h2>
-  <sub>Messages processed per second</sub>
+  <h2>95%</h2>
+  <sub>Fewer duplicate notifications</sub>
 </td>
 <td align="center" width="25%">
-  <h2>5,000+</h2>
-  <sub>Active merchants supported</sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-  <h2>200K+</h2>
-  <sub>Customers supported</sub>
-</td>
-<td align="center">
-  <h2>95%+</h2>
-  <sub>Reduction in duplicate notifications</sub>
-</td>
-<td align="center">
-  <h2>70%+</h2>
-  <sub>Faster critical MongoDB APIs</sub>
-</td>
-<td align="center">
-  <h2>99%+</h2>
-  <sub>Valid structured AI generations</sub>
+  <h2>70%</h2>
+  <sub>Faster key MongoDB APIs</sub>
 </td>
 </tr>
 </table>
@@ -104,7 +102,7 @@ public final class EngineeringProfile {
 
 APIs and services designed for sustained traffic, predictable latency, efficient pagination, and clean service boundaries.
 
-**Focus:** REST APIs, Spring Boot, Node.js, MongoDB, PostgreSQL, caching, testing.
+**Focus:** Node.js, Express, REST APIs, MongoDB, PostgreSQL, caching, testing.
 
 </td>
 <td width="33%" valign="top">
@@ -120,9 +118,9 @@ Asynchronous systems where retries, duplicates, provider failures, and partial c
 
 ### Production AI systems
 
-LLM workflows that retrieve the right context, return validated structures, and recover from model or provider failures.
+Agents and LLM workflows that retrieve the right context, check claims against sources, and recover from model or provider failures.
 
-**Focus:** LangChain, LangGraph, RAG, vector databases, tool calling, caching, structured outputs.
+**Focus:** LLM agents, evals, LangGraph, LangChain, RAG, tool calling, prompt caching, structured outputs.
 
 </td>
 </tr>
@@ -178,7 +176,7 @@ flowchart LR
     H --> D
 ```
 
-I have built AI workflows with semantic retrieval, metadata filtering, async execution, caching, retries, and structured outputs—reducing campaign creation from hours to **under five minutes** and improving content relevance by **35%+**.
+I have built AI workflows with semantic retrieval, metadata filtering, async execution, caching, retries, and structured outputs—reducing campaign creation from hours to **under five minutes** and improving content relevance by **35%**.
 
 ---
 
@@ -187,10 +185,10 @@ I have built AI workflows with semantic retrieval, metadata filtering, async exe
 <div align="center">
 
 ### Languages
-<img src="https://skillicons.dev/icons?i=java,cpp,go,ts&theme=dark" alt="Java, C++, Go and TypeScript" />
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp&theme=dark" alt="JavaScript, TypeScript, Python, Java and C++" />
 
 ### Backend, data and messaging
-<img src="https://skillicons.dev/icons?i=spring,nodejs,mongodb,postgres,redis,kafka&theme=dark" alt="Spring Boot, Node.js, MongoDB, PostgreSQL, Redis and Kafka" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,react,mongodb,postgres,redis,kafka&theme=dark" alt="Node.js, Express, React, MongoDB, PostgreSQL, Redis and Kafka" />
 
 ### Cloud, delivery and observability
 <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,githubactions,git,grafana&theme=dark" alt="AWS, Docker, Kubernetes, Jenkins, GitHub Actions, Git and Grafana" />
@@ -211,18 +209,32 @@ I have built AI workflows with semantic retrieval, metadata filtering, async exe
 ## Experience snapshot
 
 <details open>
-<summary><strong>Backend Software Engineer · SmartOrbit</strong> &nbsp; <code>May 2024 — Present</code></summary>
+<summary><strong>Founding AI Engineer · EkamApps</strong> &nbsp; <code>September 2026 — Present</code></summary>
 <br />
 
-Working on **Loyaltty**, a customer engagement and loyalty platform serving thousands of merchants and hundreds of thousands of customers.
+Working on an AI research product that finds contracts and tenders in council records.
 
-- Built backend services across loyalty, campaigns, billing, analytics, and AI-powered campaign creation.
-- Designed a Kafka-based multi-channel messaging system processing **5M+ messages/day** at **10K+ messages/second**.
-- Reduced duplicate notifications by **95%+** with Redis-backed idempotency, persistent delivery states, and controlled retries.
-- Improved critical MongoDB response times by **70%+** through compound indexing, aggregation optimization, query-plan analysis, and efficient pagination.
+- Lead three engineers: plan the work, review it, and coordinate releases and production monitoring.
+- Built the first version of a deep research agent that plans a question, searches documents and databases, and checks its claims against sources.
+- Built an eval suite of **254 test cases** to score each change before release.
+- Built a multi-agent insight feed that extracts events, judges possible stories, and ranks them for each user.
+- Led work that cut AI pipeline spend by about **50%** with batch processing, prompt caching, cheaper models, and a self-hosted model.
+- Planned and led QLoRA fine-tuning of **Qwen3-30B** for entity tagging, now in production.
+
+</details>
+
+<details open>
+<summary><strong>Software Engineer · SmartOrbit</strong> &nbsp; <code>May 2024 — September 2026</code></summary>
+<br />
+
+Worked on **Loyaltty**, a customer loyalty platform with 5,000+ merchants and 20,000+ users.
+
+- Built an LLM campaign engine with LangGraph, LangChain, and Gemini that cut campaign creation from hours to under **5 minutes**.
+- Designed a Kafka system that sends **5M+ messages/day** at **10K+ messages/second** across SMS, WhatsApp, and email.
+- Cut duplicate notifications by **95%** with Redis idempotency keys and controlled retries.
+- Made key MongoDB APIs **70%** faster with compound indexes, aggregation work, and query-plan analysis.
 - Built fault-tolerant workflows with bounded retries, dead-letter queues, provider tracking, and safe reprocessing.
-- Reduced production debugging time by **50%+** with structured logging and end-to-end tracing.
-- Built LangGraph and RAG pipelines for campaign planning, generation, retrieval, validation, and recovery.
+- Reduced production debugging time by **50%** with structured logging and end-to-end tracing.
 
 </details>
 
@@ -309,7 +321,7 @@ flowchart LR
 
 <div align="center">
 
-I enjoy discussing backend architecture, distributed systems, database performance, production AI, and difficult system-design trade-offs.
+I enjoy discussing AI agents, evals, backend architecture, distributed systems, and difficult system-design trade-offs.
 
 <br />
 
